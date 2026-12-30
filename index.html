@@ -7,12 +7,17 @@
   <meta name="description" content="App gratuita de Windows para quien dispara con una Fujifilm X-T4. Reconoce la receta de cada foto y ayuda a elegir, retocar y montar carruseles.">
   <meta name="theme-color" content="#0d0d0d">
   <link rel="canonical" href="https://fujifilm-express.github.io/">
+  <link rel="alternate" hreflang="es" href="https://fujifilm-express.github.io/">
+  <link rel="alternate" hreflang="en" href="https://fujifilm-express.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://fujifilm-express.github.io/en/">
+  <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="Fujifilm Express">
   <meta property="og:description" content="De la tarjeta a publicar, sin abrir el editor. Para quien dispara con una Fujifilm X-T4.">
   <meta property="og:image" content="https://fujifilm-express.github.io/assets/img/og.jpg">
   <meta property="og:url" content="https://fujifilm-express.github.io/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
+  <script src="assets/js/main.js" defer></script>
   <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/chakra-petch.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
@@ -26,6 +31,7 @@
       <a href="#retocar">Retocar</a>
       <a href="#publicar">Publicar</a>
       <a href="https://github.com/fujifilm-express/fujifilm-express-app">GitHub</a>
+      <a href="en/" lang="en" hreflang="en" data-lang="en">English</a>
     </nav>
   </header>
 
@@ -57,6 +63,8 @@
           <h3>Y te prepara C1–C7</h3>
           <p>Reparte tus recetas entre las siete posiciones y cópialas a mano con la ficha delante, o por USB.</p>
           <p class="note">La escritura por USB es experimental: solo en la X-T4 con firmware 2.12, y guarda antes una copia de lo que tenías.</p>
+          <h3 class="next">Cambia la simulación después</h3>
+          <p>Conecta la cámara y ella misma revela el RAF en Classic Negative, en Acros o con otra de tus recetas. Sale un JPEG nuevo; el RAF no cambia.</p>
         </div>
         <img class="screen" src="assets/img/c1c7.webp" srcset="assets/img/c1c7-1080.webp 1080w, assets/img/c1c7.webp 2160w" sizes="(min-width: 1000px) 760px, 94vw" width="2160" height="1080" loading="lazy" alt="Tabla con los ajustes de cinco recetas en las posiciones C1 a C5">
       </div>
@@ -83,7 +91,7 @@
         <p>Luz, color, curva, recorte y corrector. Y capas que encuentran solas el cielo o el sujeto, sin enviar la foto a ningún sitio.</p>
       </div>
       <img class="screen" src="assets/img/retoque.webp" srcset="assets/img/retoque-1080.webp 1080w, assets/img/retoque.webp 2160w" sizes="(min-width: 1240px) 1180px, 94vw" width="2160" height="1350" loading="lazy" alt="El editor, con una montaña en el centro, la capa Cielo a la izquierda y los ajustes a la derecha">
-      <p class="note under">Trabaja sobre el JPEG que la cámara guarda dentro del RAF: conserva el color de tu receta, pero no sustituye a un revelado RAW.</p>
+      <p class="note under">Trabaja sobre el JPEG de la cámara, suelto o dentro del RAF: conserva el color de tu receta, pero no sustituye a un revelado RAW.</p>
     </section>
 
     <section id="publicar" class="wrap">
@@ -120,7 +128,7 @@
       <div>
         <h2>Descargar</h2>
         <p class="get"><a class="button" data-download href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">Descargar para Windows</a> <a data-portable href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">Versión portable (.zip)</a></p>
-        <p class="note" data-details>Windows de 64 bits · Sin permisos de administrador</p>
+        <p class="note" data-details>Windows de 64 bits · Sin permisos de administrador · En español e inglés</p>
       </div>
       <div>
         <h3>Si Windows avisa al abrirlo</h3>
@@ -134,6 +142,5 @@
     <p>Proyecto independiente, sin relación con FUJIFILM Corporation. Fujifilm, X-T4 y los nombres de las simulaciones son marcas de sus dueños.</p>
     <p>Fotos de ejemplo de <a href="https://unsplash.com">Unsplash</a>, <a href="https://github.com/fujifilm-express/fujifilm-express.github.io#fotos">con sus autores</a>. Las recetas que se ven son inventadas.</p>
   </footer>
-  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

@@ -2,10 +2,10 @@
 
 La página de [Fujifilm Express](https://github.com/fujifilm-express/fujifilm-express-app): <https://fujifilm-express.github.io>. HTML, CSS y un poco de JavaScript, sin compilación. GitHub Pages la sirve desde la raíz de `main`.
 
-- `index.html`: la página.
+- `index.html`: la página en español. `en/index.html`: la misma en inglés. Si cambias una, cambia la otra.
 - `assets/css/style.css`: los colores de la app y la letra de su logotipo.
-- `assets/js/main.js`: enlaza la descarga con la última versión publicada. Si GitHub no responde, los botones llevan a la página de versiones.
-- `assets/img`: capturas de la app con fotos de ejemplo y recetas inventadas. No uses fotos personales: el repositorio es público.
+- `assets/js/main.js`: lleva a la página en inglés a quien no tiene el español entre sus idiomas y enlaza la descarga con la última versión publicada. Si GitHub no responde, los botones llevan a la página de versiones.
+- `assets/img`: capturas de la app con fotos de ejemplo y recetas inventadas; las de la app en inglés, en `assets/img/en`. No uses fotos personales: el repositorio es público.
 
 Para verla en local: `python3 -m http.server` y abre <http://localhost:8000>.
 

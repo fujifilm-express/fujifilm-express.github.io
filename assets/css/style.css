@@ -42,6 +42,7 @@ section:not(.hero){padding-top:clamp(5rem,11vw,9rem)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--gap);align-items:center}
 .recipes+.split{margin-top:clamp(2.5rem,6vw,5rem)}
 .split p{margin-top:.8rem}
+.split .next{margin-top:2rem}
 
 .keys{display:flex;flex-wrap:wrap;gap:.8rem 2.2rem;margin-top:1.4rem}
 .keys div{display:flex;align-items:center;gap:.6rem}
