@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fujifilm Express: de la tarjeta a publicar, sin abrir el editor</title>
-  <meta name="description" content="App gratuita de Windows para quien dispara con una Fujifilm X-T4. Reconoce la receta de cada foto y ayuda a elegir, retocar y montar carruseles.">
+  <meta name="description" content="App gratuita para Windows, macOS y Linux, para quien dispara con una Fujifilm X-T4. Reconoce la receta de cada foto y ayuda a elegir, retocar y montar carruseles.">
   <meta name="theme-color" content="#0d0d0d">
   <link rel="canonical" href="https://fujifilm-express.github.io/">
   <link rel="alternate" hreflang="es" href="https://fujifilm-express.github.io/">
@@ -88,7 +88,7 @@
     <section id="retocar" class="wrap">
       <div class="intro">
         <h2>El cielo, en un clic</h2>
-        <p>Luz, color, curva, recorte y corrector. Y capas que encuentran solas el cielo o el sujeto, sin enviar la foto a ningún sitio.</p>
+        <p>Luz, color, curva, recorte y corrector. Y capas que encuentran solas el cielo, el sujeto o el objeto que señales, sin enviar la foto a ningún sitio.</p>
       </div>
       <img class="screen" src="assets/img/retoque.webp" srcset="assets/img/retoque-1080.webp 1080w, assets/img/retoque.webp 2160w" sizes="(min-width: 1240px) 1180px, 94vw" width="2160" height="1350" loading="lazy" alt="El editor, con una montaña en el centro, la capa Cielo a la izquierda y los ajustes a la derecha">
       <p class="note under">Trabaja sobre el JPEG de la cámara, suelto o dentro del RAF: conserva el color de tu receta, pero no sustituye a un revelado RAW.</p>
@@ -124,17 +124,32 @@
       </ul>
     </section>
 
-    <section id="descargar" class="wrap download">
-      <div>
+    <section id="descargar" class="wrap">
+      <div class="intro">
         <h2>Descargar</h2>
-        <p class="get"><a class="button" data-download href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">Descargar para Windows</a> <a data-portable href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">Versión portable (.zip)</a></p>
-        <p class="note" data-details>Windows de 64 bits · Sin permisos de administrador · En español e inglés</p>
+        <p data-details>Gratis, en español e inglés.</p>
       </div>
-      <div>
-        <h3>Si Windows avisa al abrirlo</h3>
-        <p>Dirá «editor desconocido», porque el instalador no lleva la firma de pago de Windows. Pulsa <b>Más información</b> y después <b>Ejecutar de todas formas</b>.</p>
-        <p>Cada versión publica sus sumas de verificación firmadas en <a href="https://github.com/fujifilm-express/fujifilm-express-app/releases">GitHub</a>.</p>
+      <div class="systems">
+        <div data-system="windows">
+          <h3>Windows</h3>
+          <p class="note">Windows de 64 bits. Sin permisos de administrador.</p>
+          <p class="files"><a data-file="-setup.exe" href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">Instalador</a><a data-file="-portable.zip" href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">Portable (.zip)</a></p>
+          <p class="note">Avisará de «editor desconocido», porque no lleva la firma de pago de Windows. Pulsa <b>Más información</b> y después <b>Ejecutar de todas formas</b>.</p>
+        </div>
+        <div data-system="mac">
+          <h3>macOS <small>en pruebas</small></h3>
+          <p class="note">macOS 13 o posterior, con Safari 17. Apple silicon e Intel.</p>
+          <p class="files"><a data-file="-macos-universal.dmg" href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">Imagen de disco (.dmg)</a></p>
+          <p class="note">No lleva la firma de Apple. La primera vez, permítela en <b>Ajustes → Privacidad y seguridad → Abrir igualmente</b>.</p>
+        </div>
+        <div data-system="linux">
+          <h3>Linux</h3>
+          <p class="note">Debian 12, Ubuntu 22.04, Fedora o más recientes.</p>
+          <p class="files"><a data-file="-linux-x64.deb" href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">.deb</a><a data-file="-linux-x64.rpm" href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">.rpm</a><a data-file="-linux-x64.tar.gz" href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">.tar.gz</a></p>
+          <p class="note">¿Un equipo ARM? Sus paquetes están en <a href="https://github.com/fujifilm-express/fujifilm-express-app/releases/latest">GitHub</a>.</p>
+        </div>
       </div>
+      <p class="note under">La cámara por cable (importar, C1–C7 y cambiar la simulación) funciona, por ahora, solo en Windows; en los demás se importa desde la tarjeta. Cada versión publica sus sumas de verificación firmadas en <a href="https://github.com/fujifilm-express/fujifilm-express-app/releases">GitHub</a>.</p>
     </section>
   </main>
 
